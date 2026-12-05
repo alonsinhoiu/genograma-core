@@ -1,0 +1,11 @@
+{
+  "name": "proyecto-genograma-core",
+  "version": "0.1.0",
+  "description": "Motor de datos y geometría para genogramas y ecomapas",
+  "license": "MIT",
+  "main": "genogram-domain.js",
+  "scripts": {
+    "test": "node genogram-domain.test.js",
+    "example": "node examples/familia-ficticia.js"
+  }
+}
